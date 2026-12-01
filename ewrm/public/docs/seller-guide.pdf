@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2265 >>
+stream
+BT
+/F1 16 Tf 50 760 Td (EWRM Seller User Guide) Tj
+/F2 9 Tf 0 -22 Td (Electronic Waste Reverse Marketplace - EWRM Version 1.0) Tj
+/F1 11 Tf
+1 0 0 1 50 710 Tm (1. Getting Started & Verification \(FR-1.1 - FR-1.5\)) Tj
+/F2 10 Tf
+0 -15 Td (- Register using your name, email, phone number, and role = Seller.) Tj
+/F2 10 Tf
+0 -15 Td (- Passwords require >=8 chars with upper, lower, digit, and symbol.) Tj
+/F2 10 Tf
+0 -15 Td (- An Administrator reviews and approves your credentials before login.) Tj
+/F2 10 Tf
+0 -15 Td (- Confirmation is delivered via Email, SMS, and In-App notifications.) Tj
+/F2 10 Tf
+0 -15 Td () Tj
+/F1 11 Tf
+0 -15 Td (2. Profile & Payment Details \(FR-2.1 - FR-3.3\)) Tj
+/F2 10 Tf
+0 -15 Td (- Update phone, email, or profile photo anytime from Profile Settings.) Tj
+/F2 10 Tf
+0 -15 Td (- Add Bank Transfer \(Account, IFSC, Branch\) and/or UPI details.) Tj
+/F2 10 Tf
+0 -15 Td (- Company sellers must enter company name and company bank details.) Tj
+/F2 10 Tf
+0 -15 Td () Tj
+/F1 11 Tf
+0 -15 Td (3. Listing E-Waste \(FR-4.1 - FR-4.4\)) Tj
+/F2 10 Tf
+0 -15 Td (- Click "Add E-waste Listing" from your Seller Dashboard.) Tj
+/F2 10 Tf
+0 -15 Td (- Enter item type, brand, purchase date, condition, description, qty,) Tj
+/F2 10 Tf
+0 -15 Td (  and expected base price, plus pickup location and preferred time.) Tj
+/F2 10 Tf
+0 -15 Td (- Upload an item photo and purchase bill for Administrator valuation.) Tj
+/F2 10 Tf
+0 -15 Td () Tj
+/F1 11 Tf
+0 -15 Td (4. Valuation & Comparing Offers \(FR-4.5, FR-8.1 - FR-8.2\)) Tj
+/F2 10 Tf
+0 -15 Td (- An Administrator reviews your listing and approves a base price.) Tj
+/F2 10 Tf
+0 -15 Td (- Once published, verified Refurbishers & Recyclers submit offers.) Tj
+/F2 10 Tf
+0 -15 Td (- Compare offers by amount, pickup time, and buyer certification.) Tj
+/F2 10 Tf
+0 -15 Td (- Accept the best offer; EWRM creates a unique Transaction ID.) Tj
+/F2 10 Tf
+0 -15 Td () Tj
+/F1 11 Tf
+0 -15 Td (5. Pickup, Payment & Processing Tracking \(FR-4.6, FR-9, FR-10\)) Tj
+/F2 10 Tf
+0 -15 Td (- Confirm the scheduled pickup with the buyer in Transactions.) Tj
+/F2 10 Tf
+0 -15 Td (- Track buyer payment submission and Admin payment verification.) Tj
+/F2 10 Tf
+0 -15 Td (- Follow refurbishment/recycling status updates until completion.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000190 00000 n 
+0000000260 00000 n 
+0000002577 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2713
+%%EOF

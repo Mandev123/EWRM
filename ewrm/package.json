@@ -1,0 +1,19 @@
+{
+  "name": "ewrm-marketplace",
+  "version": "1.0.0",
+  "description": "Electronic Waste Reverse Marketplace (EWRM) - Built from SRS v1.0 & Architecture Report",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:https": "USE_HTTPS=true node src/server.js",
+    "seed": "node src/db/seed.js",
+    "backup": "node src/cli/backup-cli.js backup",
+    "restore": "node src/cli/backup-cli.js restore",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "author": "Samujjal Sarkar, Nongmaithem Priyangka Devi, Mandev Kumar Sharma",
+  "license": "MIT"
+}
